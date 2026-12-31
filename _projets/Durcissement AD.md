@@ -15,12 +15,19 @@ Un pc hôte, Vmware Workstation, Pingcastle, ISO Windows Server 2022 et Windows 
 
 ## Compétences mises en œuvre 
 -Exploiter des référentiels, normes et standards adoptés par le prestataire informatique.
+
 -Mettre en place et vérifier les niveaux d'habilitation associés à un service.
+
 -Vérifier les conditions de la continuité d'un service informatique.
+
 -Gérer des sauvegardes.
+
 -Traiter des demandes concernant les services réseau et système, applicatifs.
+
 -Analyser les objectifs et les modalités d'organisation d'un projet.
+
 -Évaluer les indicateurs de suivi d'un projet et analyser les écarts.
+
 
 ## Description de l'activité
 
