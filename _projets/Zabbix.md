@@ -16,10 +16,15 @@ PC windows 10, Docker Desktop, Powershell (WSL), Pyton 3.12
 La solution repose sur plusieurs conteneurs Docker :
 
 MySQL 8.0 : stocke la configuration Zabbix, l'historique des mesures et les événements.
+
 Zabbix Server : collecte les données provenant des agents, des équipements SNMP et des services HTTP.
+
 Zabbix Web : interface d'administration accessible depuis un navigateur sur le port 8080.
+
 Agent Linux : conteneur simulant un serveur Linux supervisé.
+
 Switch SNMP : conteneur simulant un commutateur administrable surveillé via le protocole SNMP.
+
 
 ## Compétences mises en oeuvre
 -Recenser et identifier les ressources numériques.
