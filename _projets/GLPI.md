@@ -31,6 +31,11 @@ Un poste client Windows joint au domaine
 
 Les trois machines virtuelles sont connectées au même réseau virtuel VMware : lan10.
 
+## Compétences mises en oeuvre
+-Déployer un service.
+
+-Mettre en place son environnement d'apprentissage personnel.
+
 
 ## Description de l'activité 
 ## 1. Configuration de la machine Debian
