@@ -3,7 +3,6 @@ title: "Audit et Durcissement d'un Contrôleur de Domaine"
 date: 10/11/2026
 cadre: "Atelier de professionnalisation"
 resume: "Audit d'Active Directory via Pingcastle et durcissement de sécurité"
-competences: [c1, c2, c4]
 ---
 
 ## Contexte
@@ -14,6 +13,14 @@ Simulation d'audit d'un domaine d'école appelé ecole.lan, le but est de rendre
 
 Un pc hôte, Vmware Workstation, Pingcastle, ISO Windows Server 2022 et Windows 10 pour les clients 
 
+## Compétences mises en œuvre 
+-Exploiter des référentiels, normes et standards adoptés par le prestataire informatique.
+-Mettre en place et vérifier les niveaux d'habilitation associés à un service.
+-Vérifier les conditions de la continuité d'un service informatique.
+-Gérer des sauvegardes.
+-Traiter des demandes concernant les services réseau et système, applicatifs.
+-Analyser les objectifs et les modalités d'organisation d'un projet.
+-Évaluer les indicateurs de suivi d'un projet et analyser les écarts.
 
 ## Description de l'activité
 
