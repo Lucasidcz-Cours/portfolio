@@ -3,7 +3,6 @@ title: "Sonde température Zabbix via Docker"
 date: 14/10/2026
 cadre: "Atelier de professionnalisation"
 resume: "Simulation et mise en place d'alerte dans l'environnement Zabbix"
-competences: [c1, c2, c4]
 ---
 
 ## Contexte
@@ -21,6 +20,18 @@ Zabbix Server : collecte les données provenant des agents, des équipements SNM
 Zabbix Web : interface d'administration accessible depuis un navigateur sur le port 8080.
 Agent Linux : conteneur simulant un serveur Linux supervisé.
 Switch SNMP : conteneur simulant un commutateur administrable surveillé via le protocole SNMP.
+
+## Compétences mises en oeuvre
+-Recenser et identifier les ressources numériques.
+
+-Exploiter des référentiels, normes et standards adoptés par le prestataire informatique.
+
+-Mettre en place son environnement d'apprentissage personnel.
+
+-Mettre en œuvre des outils et stratégies de veille informationnelle.
+
+-Gérer son identité professionnelle.
+
 
 ## Description de l'activité
 
